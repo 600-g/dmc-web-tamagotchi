@@ -1,0 +1,270 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-04-26T18:12:12.246Z",
+  "games": {
+    "dmc1": {
+      "name": "DMC1",
+      "digimons": [
+        {
+          "id": 5,
+          "name": "Devimon",
+          "stage": "Egg",
+          "stats": {
+            "hp": 0,
+            "dp": 5,
+            "atkA": 3,
+            "atkB": 3,
+            "evoTime": 10
+          },
+          "evolution": {
+            "w12": 0,
+            "w13": 0,
+            "w14": 0,
+            "w15": 0
+          },
+          "jogress": false
+        },
+        {
+          "id": 6,
+          "name": "Airdramon",
+          "stage": "Baby I",
+          "stats": {
+            "hp": 0,
+            "dp": 10,
+            "atkA": 30,
+            "atkB": 30,
+            "evoTime": 720
+          },
+          "evolution": {
+            "w12": 1,
+            "w13": 0,
+            "w14": 0,
+            "w15": 0
+          },
+          "jogress": false
+        },
+        {
+          "id": 7,
+          "name": "Numemon",
+          "stage": "Baby II",
+          "stats": {
+            "hp": 20,
+            "dp": 20,
+            "atkA": 48,
+            "atkB": 48,
+            "evoTime": 1440
+          },
+          "evolution": {
+            "w12": 2,
+            "w13": 3,
+            "w14": 30,
+            "w15": 1
+          },
+          "jogress": false
+        },
+        {
+          "id": 8,
+          "name": "Tyranomon",
+          "stage": "Baby II",
+          "stats": {
+            "hp": 20,
+            "dp": 20,
+            "atkA": 38,
+            "atkB": 38,
+            "evoTime": 1440
+          },
+          "evolution": {
+            "w12": 2,
+            "w13": 1,
+            "w14": 25,
+            "w15": 4
+          },
+          "jogress": false
+        },
+        {
+          "id": 9,
+          "name": "Meramon",
+          "stage": "Child",
+          "stats": {
+            "hp": 30,
+            "dp": 30,
+            "atkA": 59,
+            "atkB": 59,
+            "evoTime": 2160
+          },
+          "evolution": {
+            "w12": 1,
+            "w13": 3,
+            "w14": 50,
+            "w15": 3
+          },
+          "jogress": false
+        },
+        {
+          "id": 10,
+          "name": "Seadramon",
+          "stage": "Child",
+          "stats": {
+            "hp": 30,
+            "dp": 20,
+            "atkA": 59,
+            "atkB": 59,
+            "evoTime": 2160
+          },
+          "evolution": {
+            "w12": 2,
+            "w13": 2,
+            "w14": 45,
+            "w15": 3
+          },
+          "jogress": false
+        },
+        {
+          "id": 11,
+          "name": "MetalGreymon",
+          "stage": "Child",
+          "stats": {
+            "hp": 30,
+            "dp": 40,
+            "atkA": 48,
+            "atkB": 48,
+            "evoTime": 2160
+          },
+          "evolution": {
+            "w12": 1,
+            "w13": 1,
+            "w14": 50,
+            "w15": 6
+          },
+          "jogress": false
+        },
+        {
+          "id": 12,
+          "name": "Monzaemon",
+          "stage": "Child",
+          "stats": {
+            "hp": 30,
+            "dp": 30,
+            "atkA": 48,
+            "atkB": 48,
+            "evoTime": 2160
+          },
+          "evolution": {
+            "w12": 2,
+            "w13": 2,
+            "w14": 45,
+            "w15": 6
+          },
+          "jogress": false
+        },
+        {
+          "id": 13,
+          "name": "Mamemon",
+          "stage": "Child",
+          "stats": {
+            "hp": 30,
+            "dp": 30,
+            "atkA": 38,
+            "atkB": 38,
+            "evoTime": 2160
+          },
+          "evolution": {
+            "w12": 1,
+            "w13": 3,
+            "w14": 50,
+            "w15": 5
+          },
+          "jogress": false
+        },
+        {
+          "id": 14,
+          "name": "BlitzGreymon",
+          "stage": "Child",
+          "stats": {
+            "hp": 30,
+            "dp": 20,
+            "atkA": 38,
+            "atkB": 38,
+            "evoTime": 2160
+          },
+          "evolution": {
+            "w12": 2,
+            "w13": 2,
+            "w14": 45,
+            "w15": 5
+          },
+          "jogress": false
+        },
+        {
+          "id": 15,
+          "name": "ShinMonzaemon",
+          "stage": "Child",
+          "stats": {
+            "hp": 30,
+            "dp": 10,
+            "atkA": 28,
+            "atkB": 28,
+            "evoTime": 2160
+          },
+          "evolution": {
+            "w12": 3,
+            "w13": 1,
+            "w14": 40,
+            "w15": 15
+          },
+          "jogress": false
+        },
+        {
+          "id": 16,
+          "name": "BanchoMamemon",
+          "stage": "Adult",
+          "stats": {
+            "hp": 40,
+            "dp": 40,
+            "atkA": 59,
+            "atkB": 59,
+            "evoTime": 2880
+          },
+          "evolution": {
+            "w12": 1,
+            "w13": 1,
+            "w14": 100,
+            "w15": 2
+          },
+          "jogress": false
+        },
+        {
+          "id": 17,
+          "name": "OmegamonAlter-S",
+          "stage": "Adult",
+          "stats": {
+            "hp": 40,
+            "dp": 5,
+            "atkA": 59,
+            "atkB": 59,
+            "evoTime": 2880
+          },
+          "evolution": {
+            "w12": 1,
+            "w13": 2,
+            "w14": 85,
+            "w15": 7
+          },
+          "jogress": true
+        }
+      ]
+    },
+    "dmc2": {
+      "name": "DMC2",
+      "digimons": []
+    },
+    "dmc3": {
+      "name": "DMC3",
+      "digimons": []
+    },
+    "dmc4": {
+      "name": "DMC4",
+      "digimons": []
+    }
+  }
+}
